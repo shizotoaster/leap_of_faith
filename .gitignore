@@ -136,3 +136,6 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Screw you apple
+.DS_Store

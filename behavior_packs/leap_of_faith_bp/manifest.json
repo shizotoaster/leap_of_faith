@@ -1,0 +1,32 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Leap of Faith",
+    "description": "Hay bales save you from getting fall damage",
+    "uuid": "9d65c401-15cf-4ac4-b49b-43f46a400bd3",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 20, 30]
+  },
+  "modules": [
+    {
+      "description": "Leap of Faith resources",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "334fb14a-c986-4c02-8b59-f797e9639cd2",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "authors": ["shizotoaster"],
+    "product_type": "addon",
+    "license": "MIT",
+    "url": "https://github.com/shizotoaster/leap_of_faith"
+  }
+}
